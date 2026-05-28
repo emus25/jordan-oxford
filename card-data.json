@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "exportedAt": "2026-05-28T20:57:47.329Z",
+  "card": {
+    "genInfo": {
+      "prefix": null,
+      "fname": "Jordan",
+      "lname": "Oxford",
+      "pronouns": null,
+      "name": null,
+      "title": null,
+      "biz": "Oxfit Coaching",
+      "desc": null,
+      "key": null,
+      "fp": null,
+      "tracker": null,
+      "fontLink": null,
+      "fontCss": null,
+      "street": "",
+      "city": "",
+      "state": "",
+      "postal": "",
+      "country": "",
+      "beforeTextLink": "Get your card @",
+      "linkedText": "Exposure Boost 👨‍💻",
+      "url": "https://o2o.to/i/1QdFNT",
+      "seoTitle": null,
+      "metaDescription": null,
+      "customFavi": "https://i.postimg.cc/5thwj3zr/oxfit-(1).png",
+      "shareImg": "https://i.postimg.cc/5thwj3zr/oxfit-(1).png",
+      "bookMarkImg": "https://i.postimg.cc/5thwj3zr/oxfit-(1).png",
+      "bookMarkTitle": null,
+      "metaName": null,
+      "metaContent": null,
+      "metaURL": null
+    },
+    "colors": {
+      "logoBg": {
+        "color": "#000000",
+        "openPalette": false
+      },
+      "mainBg": {
+        "color": "#000000",
+        "openPalette": false
+      },
+      "buttonBg": {
+        "color": "#FFFFFF",
+        "openPalette": false
+      },
+      "cardBg": {
+        "color": "#0F0F0F",
+        "openPalette": false
+      }
+    },
+    "hostedURL": null,
+    "footerCredit": true,
+    "footerCreditCustom": true,
+    "logoOrHeader": true,
+    "customFavicon": true,
+    "shareImage": true,
+    "seoOpti": true,
+    "seoOptimization": false,
+    "metaData": false,
+    "simplifyCard": false,
+    "isFeaturedOn": false,
+    "customFavi": true,
+    "bookMarkImg": null,
+    "bookMarkImage": true,
+    "bookMarkTitle": false,
+    "shareImg": null,
+    "images": {
+      "logo": null,
+      "photo": null,
+      "cover": {
+        "file": "cover.png",
+        "ext": "png",
+        "mime": "image/png"
+      },
+      "icon": null
+    },
+    "primaryActions": [
+      {
+        "name": "Mobile",
+        "href": "tel:",
+        "placeholder": "+1XXXXXXXXXX",
+        "value": "+447412044460",
+        "label": "Your Mobile Number"
+      },
+      {
+        "name": "whatsApp",
+        "placeholder": "https://wa.me/profileID",
+        "value": "https://wa.me/+447412044460",
+        "label": "Your WhatsApp URL"
+      }
+    ],
+    "secondaryActions": [
+      {
+        "name": "instagram",
+        "placeholder": "https://instagram.com/UserName",
+        "value": "https://www.instagram.com/oxfit_coaching/",
+        "color": "#405de6",
+        "label": "Your Instagram URL"
+      }
+    ],
+    "featured": [
+      {
+        "title": "",
+        "content": [
+          {
+            "label": "Free 30 Minute Call",
+            "link": "http://calendly.com/jordanoxford/30min",
+            "contentType": "customButton"
+          },
+          {
+            "label": "Work With Me",
+            "link": "https://form.typeform.com/to/KIWnQx38",
+            "contentType": "customButton"
+          }
+        ]
+      }
+    ]
+  }
+}
